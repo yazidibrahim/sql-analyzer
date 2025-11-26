@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+pydantic
+sql-metadata
+psycopg
+python-dotenv
+huggingface_hub
+groq
+plotly   # if you still want charts for breakdowns
